@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Import Google Icon Font-->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
+    <!--FontAwesome icons-->
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css">
+
+
+    <!-- Compiled and minified CSS --> 
+    <!--Materialize CSS est un framework front-end basé sur les principes de Material Design de Google. 
+    Il fournit des composants CSS et JavaScript préconstruits qui facilitent le développement de sites web réactifs et 
+    esthétiquement plaisants, respectant les principes de Material Design.-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+     
+    
+    <title>LOVE FASHION</title>
+
+    <!--Style-->
+    <style>
+      header{
+        background: url(img/main.jpg);
+        background-position: center;/*permet de définir la position de l'image de fond main.jpg dans header.cela signifie que 
+        l'image de fond sera centrée horizontalement et verticalement par rapport à l'élément contenant header.*/
+        background-size: cover;/*pour redimensionner l'image afin qu'elle couvre entièrement le conteneur(ici header) sans distorsion*/
+        min-height: 1000px;/*Hauteur minimale garantie 1000 pixels càd l'élément header ne rétrécira jamais en dessous de la valeur spécifiée ici 1000 pixels.
+        Y'a extensibilité càd Si le contenu de l'élément header nécessite une hauteur plus grande, l'élément header s'adaptera et deviendra plus grand que 
+        la hauteur minimale spécifiée.*/
+      }
+      @media screen and (max-width:650px) {
+        header{
+          min-height: 500px;
+        }
+      }/* si la largeur de la page web descend en moins 650px, alors l'hauteur minimale garantie de header descend aussi à 500 pixels*/
+      .section{
+        padding-bottom: 4vw;/*applique un padding en bas de 4% de la largeur de la fenêtre d'affichage.*/
+        padding-top: 4vw;/*applique un padding en haut de 4% de la largeur de la fenêtre d'affichage.*/
+      }
+      .tabs .indicator{
+        background-color: #000;/*l'indicator est le trait en dessous de l'onglet qui indique visuellement l'onglet dans tabs actuellement selectionné. Et ici ce trait est en noir*/
+      }
+      .tabs .tab a:hover, 
+      .tabs .tab a:focus.active {
+        background-color: transparent;
+        color: #ee6e73;
+      }/*.tabs .tab a:hover : Lorsque l'utilisateur survole un lien dans un onglet par le curseur, la couleur de fond du lien devient transparente et la couleur du texte change en #ee6e73.
+       Et .tabs .tab a:focus.active : Lorsque le lien d'un onglet est au focus, a couleur de fond du lien devient transparente et la couleur du texte change en #ee6e73.*/
+      
+    </style>
+
+  </head>
+
+
+  <body>
+    <!--header-->
+    <header>
+      <nav class="nav-wrapper transparent">
+        <div class="container">
+          <a href="#" class="brand-logo">o_O LOVE</a><!--class="brand-logo"centre verticalement le logo dans la barre de navigation et applique des marges et des tailles de 
+          police par défaut pour s'assurer qu'il est bien positionné et visible. Généralement appliquée à un élément <a> ou <img> dans la barre de navigation pour indiquer 
+            visuellement le logo ou le nom de la marque.-->
+          <a href="#" class="sidenav-trigger" data-target="mobile"><i class="material-icons">menu</i></a><!--class="sidenav-trigger" est utilisée dans Materialize CSS pour 
+          désigner un élément qui déclenchera l'ouverture d'un "sidenav". dans notre cas c'est l'icone menu qui declenchera l'evenement-->
+
+          <ul class="right hide-on-med-and-down"><!--class="right" floatte à droite le contenu de ul et hide-on-med-and-down pour masquer le contenu de ul sur les écrans de taille 
+            moyenne et plus petite-->
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">COLLECTIONS</a></li>
+            <li><a href="#">SHOPS</a></li>
+            <li><a href="#">CONTACT</a></li>
+          </ul>
+
+          <ul class="sidenav grey darken-4 center" id="mobile"><!--comme cet ul a sidenav comme classe il aura un evenement sidenav(comme specifié sans notre script en bas) grace à son id qui est mobile car
+            data-target de menu(element declencheur de sidenav) est aussi mobile. grey darken-4 le sevnav a la couleur grise foncée et center cad les ecrits home,collections,shops, contact et o_O LOVE seront centrés -->
+            <h3 class="white-text center">o_O LOVE</h3><!-- "white-text center" cad notre h3 sera en blanc et centré-->
+            <li><a href="#" class="waves-effect waves-light white-text">HOME</a></li><!--waves-effect Lorsque l'utilisateur clique sur l'élément, une animation d'onde se propage à partir du point de clic.
+            waves-light cette animation d'onde sera de couleur claire"-->
+            <li><a href="#" class="waves-effect waves-light white-text">COLLECTIONS</a></li>
+            <li><a href="#" class="waves-effect waves-light white-text">SHOPS</a></li>
+            <li><a href="#" class="waves-effect waves-light white-text">CONTACT</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!--img with description-->
+    <section class="container section">
+      <div class="row">
+        <div class="col s12 l6">
+          <img src="img/leather.jpg" class="responsive-img materialboxed"><!--"responsive-img" est utilisé pour rendre les images fluides et  cad  s'adapte automatiquement à la taille de son conteneur parent, ce qui signifie 
+          qu'elle redimensionnera en fonction de la largeur du conteneur tout en maintenant ses proportions. Et materialboxed est utilisé pour appliquer un effet de zoom d'image-->
+        </div>
+        <div class="col s12 l6">
+          <h2>LEATHER</h2>
+          <p>Lorem Ipsum has been the industry's 
+            standard dummy text ever since the 1500s, 
+            when an unknown printer took a galley of type 
+            and scrambled it to make a type specimen book.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col s12 l6 push-l7"><!--signifie que l'élément sera déplacé vers la droite par 7 colonnes sur des écrans de grande taille-->
+          <img src="img/jeans.jpg" class="responsive-img materialboxed">
+        </div>
+        <div class="col s12 l6 pull-l5"><!-- l'élément sera déplacé vers la gauche par 5 colonnes.-->
+          <h2>LEVI'S</h2>
+          <p>Lorem Ipsum has been the industry's 
+            standard dummy text ever since the 1500s, 
+            when an unknown printer took a galley of type 
+            and scrambled it to make a type specimen book.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col s12 l6">
+          <img src="img/watch.jpg" class="responsive-img materialboxed">
+        </div>
+        <div class="col s12 l6">
+          <h2>WATCHES</h2>
+          <p>Lorem Ipsum has been the industry's 
+            standard dummy text ever since the 1500s, 
+            when an unknown printer took a galley of type 
+            and scrambled it to make a type specimen book.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!--parallax 1st-->
+    <div class="parallax-container">
+      <div class="parallax"><!--parallax est utilisée pour créer un effet de parallaxe, où l'image d'arrière-plan se déplace à un rythme différent par rapport au contenu au premier plan lors du défilement de la page. 
+        Cet effet ajoute une impression de profondeur et une expérience visuelle attrayante pour l'utilisateur.-->
+        <img src="img/p1.jpg" class="responsive-img">
+      </div>
+    </div>
+
+    <!--tabs-->
+    <section class="container section">
+      <div class="row">
+
+        <div class="col s12 l5">
+          <h4 class="black-text">New Trend Info...</h4>
+          <p>Lorem Ipsum has been the industry's 
+            standard dummy text ever since the 1500s, 
+            when an unknown printer took a galley of type 
+            and scrambled it to make a type specimen book.</p>
+          <p>Lorem Ipsum has been the industry's 
+            standard dummy text ever since the 1500s, 
+            when an unknown printer took a galley of type 
+            and scrambled it to make a type specimen book.</p>
+        </div>
+
+
+        <div class="col s12 l6 offset-l1"><!--col indique que cet élément est une colonne dans le système de grille. s12("small" cad petit écran généralement des téléphones) indique que la colonne occupe toutes les 12 
+          colonnes de la grille sur les petits écrans. l6("large" cad grand écran) indique que la colonne occupe 6 colonnes de la grille sur les grands écrans (la moitié de la largeur). offset signifie décaler la colonne d'un 
+          certain nombre de colonnes donc offset-l1 signifie que le décalage s'applique aux grands écrans (large) et que la colonne est décalée de 1 colonne vers la droite.-->
+
+
+          <!--ul class="tabs" pour les onglets. Chaque onglet est défini par un élément de liste (<li class="tab col s4">), avec un lien (<a href="#test1">) pointant vers le contenu associé.
+          Le contenu de chaque onglet est placé dans des divs séparés avec des IDs correspondants (par exemple, id="test1").-->
+          <ul class="tabs"><!--class="tabs" pour créer une liste non ordonnée qui sera stylisée pour ressembler à des onglets. Ces onglets permettent de basculer entre différents contenus dans une interface utilisateur.-->
+            <li class="tab col s4">
+              <a href="#dg" class="black-text">Design Details</a>
+            </li>
+            <li class="tab col s4">
+              <a href="#fs" class="black-text">Fashion Details</a>
+            </li>
+            <li class="tab col s4">
+              <a href="#ds" class="black-text">Designer</a>
+            </li>
+          </ul>
+
+          <div class="col s12" id="dg">
+            <p class="flow-text black-text">NEW DESIGN</p><!--flow-text ajuste dynamiquement la taille du texte pour s'adapter à la largeur de la fenêtre du navigateur ou de l'appareil.-->
+            <p>Lorem Ipsum has been the industry's 
+              standard dummy text ever since the 1500s, 
+              when an unknown printer took a galley of type 
+              and scrambled it to make a type specimen book.</p>
+            <p>Lorem Ipsum has been the industry's 
+              standard dummy text ever since the 1500s, 
+              when an unknown printer took a galley of type 
+              and scrambled it to make a type specimen book.</p>
+          </div>
+
+          <div class="col s12" id="fs">
+            <p class="flow-text black-text">NEW FASHION</p>
+            <p>Ipsum has been the industry's 
+              standard dummy text, 
+              when an unknown printer took a galley of type 
+              and scrambled it to make a type specimen book.</p>
+            <p>Ipsum has been the industry's 
+              standard dummy text, 
+              when an unknown printer took a galley of type 
+              and scrambled it to make a type specimen book.</p>
+          </div>
+
+          <div class="col s12" id="ds">
+            <p class="flow-text black-text">CONCEPTION</p>
+            <p>trevor  kelce is a designer who has been the industry's 
+              standard dummy text, 
+              when an unknown printer took a galley of type 
+              and scrambled it to make a type specimen book.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!--parallax 2nd-->
+    <div class="parallax-container">
+      <div class="parallax">
+        <img src="img/p2.jpg" class="responsive-img">
+      </div>
+    </div>
+
+    <!--contact-->
+    <section class="container section">
+      <div class="row">
+
+        <div class="col s12 l5">
+          <h3 class="black-text">CONTACTER NOUS</h3>
+          <p>Lorem Ipsum has been the industry's 
+            standard dummy text ever since the 1500s, 
+            when an unknown printer took a galley of type 
+            and scrambled it to make a type specimen book.</p>
+          <p>Lorem Ipsum has been the industry's 
+            standard dummy text ever since the 1500s, 
+            when an unknown printer took a galley of type 
+            and scrambled it to make a type specimen book.</p>
+          <p>Lorem Ipsum has been the industry's 
+            standard dummy text ever since the 1500s, 
+            when an unknown printer took a galley of type 
+            and scrambled it to make a type specimen book.</p>
+        </div>
+
+        <div class="col s12 l5 offset-l2">
+          <form action="">
+            <div class="input-field"><!--cette classe applique des styles spécifiques aux champs de saisie de formulaire, tels que le positionnement des étiquettes, la mise en forme des champs de saisie, et l'intégration des icônes de préfixe.-->
+              <i class="material-icons prefix">email</i><!--material-icons : Indique que l'élément <i> utilise une icône de la bibliothèque Material Icons. Et prefix : Positionne l'icône en tant que préfixe pour le champ de saisie, alignant l'icône avec le champ de saisie.-->
+              <input id="icon_email" type="email">
+              <label for="icon_email">Email Here</label>
+            </div>
+            <div class="input-field">
+              <i class="material-icons prefix">message</i>
+              <textarea name="" id="message" class="materialize-textarea"></textarea><!--la classe materialize-textarea applique des styles Materialize CSS au champ <textarea>, améliorant son apparence et son comportement.-->
+              <label for="message">Message Here</label>
+            </div>
+            <div class="input-field">
+              <i class="material-icons prefix">today</i><!--pour afficher une icône de calendrier (representée par today)-->
+              <input type="text" id="date" class="datepicker">
+              <label for="date">Choose your date</label>
+            </div>
+            <div class="input-field">
+              <p>Skills Required..</p>
+              <p>
+                <label>
+                  <input type="checkbox">
+                  <span>Designing</span>
+                </label>
+              </p>
+              <p>
+                <label>
+                  <input type="checkbox">
+                  <span>Modeling</span>
+                </label>
+              </p>
+              <div class="input-field center">
+                <button class="btn black waves-effect waves-light white-text">SUBMIT</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!--page footer-->
+    <footer class="page-footer grey darken-4">
+
+      <div class="container">
+
+        <div class="row">
+          <div class="col s12 l6">
+            <h5>ABOUT US</h5>
+            <p> who has been the industry's standard dummy text, when an unknown 
+              printer took a galley of type and scrambled it to make a type specimen book.</p>
+            <p> who has been the industry's standard dummy text, when an unknown 
+              printer took a galley of type and scrambled it to make a type specimen book.</p>
+          </div>
+          <div class="col s12 l4 offset-l2 input-field">
+            <h5>CONNECT US</h5>
+            <ul>
+              <li><a href="#" class="white-text">FACEBOOK</a></li>
+              <li><a href="#" class="white-text">TWITTER</a></li>
+              <li><a href="#" class="white-text">INSTAGRAM</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="container center cyan-text"><h6>&copy;o_O LOVE</h6></div>
+
+      </div>
+
+    </footer>
+
+
+
+    <!--Compiled and minified Jquery-->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Compiled and minified JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+      
+    <script>
+      $(document).ready(function(){
+        $('.sidenav').sidenav();//tous les éléments ayant sidenav comme classe auront un evenement sidenav.
+        $('.materialboxed').materialbox();//pour que tous les éléments dans le document qui ont la classe materialboxed aient l'effet de boîte matérielle.
+        $('.parallax').parallax();//initialise l'effet de parallaxe sur les éléments de la page qui ont la classe parallax.
+        $('.tabs').tabs();//initialise les éléments avec la classe tabs pour activer la fonctionnalité des onglets.
+        $('.datepicker').datepicker();
+      })
+    </script>
+
+  </body>
+</html>

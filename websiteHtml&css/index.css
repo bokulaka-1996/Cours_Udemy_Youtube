@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    width: 100%;/* la div prend toute la largeur de la page web*/
+    background: linear-gradient(to top, rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%), url(img.jpeg); /* le linear-gradient assombrit l'image img.jpeg*/
+    background-position: center; /*centrer notre image de notre background*/
+    background-size: cover;/*le meme principe avec background-position*/
+    height: 190vh; /* la longueur de main*/
+}
+.navbar{
+    width: 1200px;/*largeur*/
+    height: 75px;
+    margin: auto;/*la div navbar sera centré horizontalement à l'intérieur de son conteneur parent.
+    càd il aura une marge automatiquement calculée et répartie de manière égale sur ses côtés 
+    gauche et droit à l'intérieur de son conteneur parent de 200 pixels de largeur, ce qui le 
+    centrera horizontalement*/
+}
+
+.icon{
+    width: 200px;
+    float: left; /*floter le div à gauche*/
+    height: 70px;
+}
+
+@font-face {
+    font-family: 'chomsky';
+    src: url(Chomsky.otf);
+}
+.logo{
+    color: orange;
+    font-size: 40px;
+    font-family: 'chomsky';
+    padding-left: 20px;
+    float: left;/*floter le div à gauche*/
+    padding-top: 10px;
+}
+
+.menu{
+    width: 400px;
+    float: left;
+    height: 70px;
+}
+ul{
+    float: left;/*indique que les éléments <ul> flotteront du côté gauche de leur conteneur parent càd d'autres 
+    éléments peuvent entourer l'élément <ul> sur son côté droit.*/
+    display: flex; 
+    justify-content: center;/*aligne les éléments enfants horizontalement au centre de l'élément ul*/
+    align-items: center;/*aligne les éléments enfants verticalement au centre de l'élément ul*/
+}
+ul li{
+    list-style: none; /*enlever les points devant nos listes*/
+    margin-left: 58px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+
+ul li a{
+    text-decoration: none;/*Pour enlever les barres qui soulignent nos liens*/
+    color: white;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+}
+ul li a:hover{
+    color: orange;
+}
+
+.search{
+    width: 330px;
+    float: left;
+    margin-left: 270px; /*marge gauche*/
+}
+.srch{
+    font-family: 'Times New Roman';
+    width: 200px;
+    height: 40px;
+    background: transparent; /*la classe srch soit transparent */
+    border: 1px solid orange; /* "1px" spécifie l'épaisseur de la bordure de l'element de notre classe
+    "solid" indique que le style de la bordure est solide, càd elle est pleine sans aucun motif.*/
+    margin-top: 13px;
+    color: #fff;
+    border-right: none;/*supprimer la bordure droite d'un élément HTML.*/
+    font-size: 16px;
+    float: left;
+    padding: 10px;
+    border-bottom-left-radius: 5px;/*le coin inférieur gauche de l'élément de notre classe srch a 5px.*/
+    border-top-left-radius: 5px; /*le coin superieur gauche de l'élément de notre classe srch a 5px.*/
+}
+.btn{
+    width: 100px;
+    height: 40px;
+    background: #ff7200;
+    border: 2px solid #ff7200;
+    color: #fff;
+    font-size: 15px;
+    margin-top: 13px;
+    border-bottom-right-radius: 5px;/*le coin inférieur droit de l'élément de notre classe btn a 5px.*/
+    border-top-right-radius: 5px;/*le coin supérieur droit de l'élément de notre classe btn a 5px.*/
+    cursor: pointer;
+}
+.btn:focus{
+    outline: none; /*lorsque le bouton (.btn) obtient le focus(sélectionné par l'utilisateur par exemple en 
+    cliquant dessus avec la souris ou en y naviguant avec le clavier), l'effet de contour par défaut est supprimé.*/
+}
+.srch:focus{
+    outline: none;
+}
+
+.content{
+    width: 1200px;
+    height: auto;/*l'élément s'ajustera automatiquement en hauteur pour s'adapter à son contenu, ce qui signifie qu'il 
+    augmentera ou diminuera en hauteur en fonction de la quantité de contenu qu'il contient.*/
+    margin: auto;
+    color: #fff;
+    position: relative; 
+}
+.content .par{
+    padding-left: 20px;
+    padding-bottom: 25px;
+    font-family: Arial;
+    letter-spacing: 2px;/*spécifie l'espacement de 2px entre les caractères dans l'élément texte dans notre balise p.*/
+    line-height: 30px;/*spécifie la distance verticale entre les lignes de texte dans un élément dans notre balise p.*/
+}
+.content h1{
+    font-family: 'Times New Roman';
+    font-size: 50px;
+    padding-left: 20px;
+    margin-top: 9%;
+    letter-spacing: 2px;
+}
+.content .cn{
+    width: 180px;
+    height: 40px;
+    background: #ff7200;
+    border: none;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .4s ease; /*si le curseur passe sur le button, la couleur change et dès que le curseur
+    quitte le button, ce dernier prendra 0.4s pour revenir à sa couleur initiale */
+}
+.content .cn a{
+    text-decoration: none;
+    color: #000;
+    transition: .3s ease;
+    font-weight: bold;
+    font-family: 'calibri';
+}
+.cn:hover{
+    background-color: #fff;/*Une fois que le cursor passe sur le button, ce dernier devient blanc*/
+}
+.content span{
+    color: #ff7200;
+    font-size: 60px;
+}
+
+.form{
+    width: 250px;
+    height: 380px;
+    background: linear-gradient(to top, rgba(0,0,0,0.8)50%,rgba(0,0,0,0.8)50%);/*décrit un dégradé linéaire qui commence 
+    à la moitié de l'élément et se dirige vers le haut avec une couleur RGBA (noir avec une opacité de 0.8) à 50% de l'élément. 
+    Cependant, dans ce cas précis, les couleurs sont les mêmes (rgba(0,0,0,0.8)), ce qui signifie que la transition est invisible, 
+    donnant l'impression que l'élément est complètement rempli de la même couleur noire avec une opacité de 0.8.*/
+    position: absolute;
+    top: -20px;/*comme la position est absolute, l'element est placé 20 pixels au-dessus du bord supérieur de son conteneur positionné*/
+    left: 870px;/*cet élément sera positionné 870 pixels à droite du bord gauche de son conteneur positionné ou de la fenêtre du navigateur, s'il n'y a pas de conteneur positionné.*/
+    border-radius: 10px;
+    padding: 25px;
+}
+.form h2{
+    width: 220px;
+    font-family: sans-serif;
+    text-align: center;
+    color: #ff7200;
+    background-color: #fff;
+    border-radius: 10px;
+    margin: 2px;
+    padding: 8px;
+}
+.form input{
+    width: 240;
+    height: 35px;
+    background: transparent;
+    border-bottom: 1px solid #ff7200;
+    border-right: none; /*pas de bordure à droit de l'input*/
+    border-left: none;/*pas de bordure à gauche de l'input*/
+    border-top: none;
+    color: #fff;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+.form input:focus{
+    outline: none;/*outline: none; supprime le contour par défaut qui 
+    apparaît autour des champs de saisie lorsqu'ils sont en focus.*/
+}
+::placeholder{
+    color: #fff;
+    font-family: Arial;
+}
+.btnn{
+    width: 240px;
+    height: 40px;
+    background: #ff7200;
+    margin-top: 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none; /*border: none; supprime toutes les bordures de ces éléments.*/
+    cursor: pointer;
+    color: #fff;
+}
+.btnn:hover{
+    background: #fff;
+    color: #ff7200;
+}
+.btnn a{
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+.form .link{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    padding-top: 20px;
+    text-align: center;
+}
+.form .link a{
+    text-decoration: none;
+    color: #ff7200;
+}
+.form .link a:hover{
+    color: red;
+}
+
+.liw{
+    padding-top: 15px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.icons a{
+    text-decoration: none;
+    color: #fff;/*les icones seront blancs*/
+}
+.icons ion-icon{
+    color: #fff;
+    font-size: 30px;
+    padding-left: 14px;
+    padding-top: 2px;
+    transition: 0.3s ease;
+}
+.icons ion-icon:hover{
+    color: #ff7200;
+}
+
+
+
